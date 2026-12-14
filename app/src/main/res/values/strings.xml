@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">AppLocker</string>
+    <string name="accessibility_service_label">AppLocker Protection Engine</string>
+    <string name="accessibility_service_description">Detects when a locked app opens so AppLocker can secure it immediately with minimal battery usage. Does not read screen text or personal content.</string>
+    <string name="usage_monitor_channel_name">Protection Monitor</string>
+    <string name="usage_monitor_channel_description">Lightweight notification shown only when Usage Stats fallback monitoring is active.</string>
+    <string name="usage_monitor_notification_title">AppLocker Protection Active</string>
+    <string name="usage_monitor_notification_text">Monitoring locked apps while screen is on</string>
+    <string name="nav_apps">Apps</string>
+    <string name="nav_themes">Themes</string>
+    <string name="nav_intruders">Intruders</string>
+    <string name="nav_settings">Settings</string>
+</resources>

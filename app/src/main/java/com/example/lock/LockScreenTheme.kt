@@ -1,0 +1,105 @@
+package com.example.lock
+
+import androidx.compose.ui.graphics.Color
+
+data class LockScreenThemeSpec(
+  val id: String,
+  val name: String,
+  val tagline: String,
+  val gradientStart: Color,
+  val gradientEnd: Color,
+  val accentColor: Color,
+  val keySurfaceColor: Color,
+  val keyBorderColor: Color,
+  val primaryTextColor: Color,
+  val secondaryTextColor: Color,
+  val errorColor: Color,
+  val isLightTheme: Boolean = false,
+)
+
+object LockScreenThemes {
+  val all: List<LockScreenThemeSpec> =
+    listOf(
+      LockScreenThemeSpec(
+        id = "sleek_vault",
+        name = "Sleek Vault",
+        tagline = "Deep slate & luminous cyan shield",
+        gradientStart = Color(0xFF0B111E),
+        gradientEnd = Color(0xFF13243C),
+        accentColor = Color(0xFF22D3EE),
+        keySurfaceColor = Color(0xFF162338),
+        keyBorderColor = Color(0xFF283C5C),
+        primaryTextColor = Color(0xFFF1F5F9),
+        secondaryTextColor = Color(0xFF94A3B8),
+        errorColor = Color(0xFFF43F5E),
+      ),
+      LockScreenThemeSpec(
+        id = "midnight_obsidian",
+        name = "Midnight OLED",
+        tagline = "Pure black for maximum AMOLED savings",
+        gradientStart = Color(0xFF000000),
+        gradientEnd = Color(0xFF0A0D12),
+        accentColor = Color(0xFFE2E8F0),
+        keySurfaceColor = Color(0xFF0F131A),
+        keyBorderColor = Color(0xFF1E2633),
+        primaryTextColor = Color(0xFFFFFFFF),
+        secondaryTextColor = Color(0xFF7D899C),
+        errorColor = Color(0xFFFB7185),
+      ),
+      LockScreenThemeSpec(
+        id = "cyber_matrix",
+        name = "Cyber Emerald",
+        tagline = "Tactical emerald & neon mint",
+        gradientStart = Color(0xFF031410),
+        gradientEnd = Color(0xFF0A2920),
+        accentColor = Color(0xFF34D399),
+        keySurfaceColor = Color(0xFF0D2E25),
+        keyBorderColor = Color(0xFF1B4D3E),
+        primaryTextColor = Color(0xFFECFDF5),
+        secondaryTextColor = Color(0xFF6EE7B7),
+        errorColor = Color(0xFFF43F5E),
+      ),
+      LockScreenThemeSpec(
+        id = "aurora_frosted",
+        name = "Aurora Indigo",
+        tagline = "Nocturnal indigo & prism glow",
+        gradientStart = Color(0xFF0F0E2A),
+        gradientEnd = Color(0xFF1F1C4D),
+        accentColor = Color(0xFF818CF8),
+        keySurfaceColor = Color(0xFF222052),
+        keyBorderColor = Color(0xFF3B387A),
+        primaryTextColor = Color(0xFFEEF2FF),
+        secondaryTextColor = Color(0xFFA5B4FC),
+        errorColor = Color(0xFFFB7185),
+      ),
+      LockScreenThemeSpec(
+        id = "solar_amber",
+        name = "Solar Amber",
+        tagline = "Warm obsidian & forged gold",
+        gradientStart = Color(0xFF160F09),
+        gradientEnd = Color(0xFF2A1B10),
+        accentColor = Color(0xFFFBBF24),
+        keySurfaceColor = Color(0xFF2D1E13),
+        keyBorderColor = Color(0xFF4B3321),
+        primaryTextColor = Color(0xFFFFFBEB),
+        secondaryTextColor = Color(0xFFFCD34D),
+        errorColor = Color(0xFFFB7185),
+      ),
+      LockScreenThemeSpec(
+        id = "minimalist_frost",
+        name = "Minimalist Frost",
+        tagline = "Crisp daylight slate & ocean blue",
+        gradientStart = Color(0xFFF4F7FB),
+        gradientEnd = Color(0xFFE2EBF5),
+        accentColor = Color(0xFF0284C7),
+        keySurfaceColor = Color(0xFFFFFFFF),
+        keyBorderColor = Color(0xFFCBD8E8),
+        primaryTextColor = Color(0xFF0F172A),
+        secondaryTextColor = Color(0xFF475569),
+        errorColor = Color(0xFFE11D48),
+        isLightTheme = true,
+      ),
+    )
+
+  fun findById(id: String): LockScreenThemeSpec = all.firstOrNull { it.id == id } ?: all.first()
+}

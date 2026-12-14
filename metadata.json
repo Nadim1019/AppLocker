@@ -1,0 +1,6 @@
+{
+  "name": "AppLocker",
+  "description": "Lightweight, battery-efficient app locker with fingerprint unlock, PIN/Pattern/Password fallback, custom lock screen themes, dark mode, and intruder selfie capture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
